@@ -4,7 +4,7 @@ Fresh hiring posts shared directly by founders, engineering managers, and team l
 
 ⭐ **Star this repo** to bookmark it · 🇺🇸 **[US Hidden Jobs](https://hiringsonar.com/us-hidden-jobs?ref=github-repo)** · 🎓 **[US New Grad Jobs](https://hiringsonar.com/new-grad-jobs?ref=github-repo)** · 🔔 **[Get instant Telegram alerts on HiringSonar](https://hiringsonar.com/?ref=github-repo)** · 🧪 **[Try matching your resume with zero signup](https://hiringsonar.com/#try)**
 
-_Last updated: **26 Dec 2026 23:22 UTC** · Showing **98** fresh posts from the last 72 hours._
+_Last updated: **27 Dec 2026 04:10 UTC** · Showing **98** fresh posts from the last 72 hours._
 
 ---
 
@@ -14,19 +14,20 @@ _Last updated: **26 Dec 2026 23:22 UTC** · Showing **98** fresh posts from the 
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Acunor** | Lead AI Systems Architect | San Francisco | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/19e3df914ab0cd4e/lead-ai-systems-architect-acunor?ref=github-repo) |
 | **Startup team** | MLOps Engineer | Usa | LinkedIn post | 5d ago | [Direct Gmail →](https://hiringsonar.com/jobs/91356df425e2fb4a/mlops-engineer?ref=github-repo) |
+| **People In AI** | Director of Data Product and Analytics | New York | LinkedIn post | 9h ago | [Open role →](https://hiringsonar.com/jobs/2232365bc8b89eed/director-of-data-product-and-analytics-people-in-ai?ref=github-repo) |
 | **RELQ TECHNOLOGIES** | Product Manager - SaaS Products | Chicago | LinkedIn post | 1d ago | [Open role →](https://hiringsonar.com/jobs/8d119f12e1c3182a/product-manager-saas-products-relq-technologies?ref=github-repo) |
 | **Synstack Technologies** | Lead Data Analyst | Los Angeles | LinkedIn post | 1d ago | [Open role →](https://hiringsonar.com/jobs/0d9353536677057e/lead-data-analyst-synstack-technologies?ref=github-repo) |
-| **Amazon** | Senior Software Development Engineer, Software Defined Network Agent | Remote | Bluesky post | 1d ago | [Open role →](https://hiringsonar.com/jobs/e71b0ddb23eede49/senior-software-development-engineer-software-defined-network-agent-amazon?ref=github-repo) |
+| **Amazon** | Senior Software Development Engineer, Software Defined Network Agent | Remote | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/e71b0ddb23eede49/senior-software-development-engineer-software-defined-network-agent-amazon?ref=github-repo) |
 | **Amazon Leo** | Senior Software Development Engineer, Network Operations | Remote | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/eaf9f497922b5a58/senior-software-development-engineer-network-operations-amazon-leo?ref=github-repo) |
 | **JPMorganChase** | Backend Software Engineer III - JAVA/Springboot | Chicago | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/1208373541d4ada2/backend-software-engineer-iii-java-springboot-jpmorganchase?ref=github-repo) |
 | **Amazon** | Software Development Engineer, Leo Telemetry Platform | Remote | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/fed6e4ec7582599f/software-development-engineer-leo-telemetry-platform-amazon?ref=github-repo) |
 | **Amazon Leo** | Software Development Engineer, Leo Telemetry Platform | Remote | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/952638f7fba19f09/software-development-engineer-leo-telemetry-platform-amazon-leo?ref=github-repo) |
-| **Stoke Space** | Vehicle Software Engineer | Kent | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/6abe6bebef72efe4/vehicle-software-engineer-stoke-space?ref=github-repo) |
+| **Stoke Space** | Vehicle Software Engineer | Kent | Bluesky post | 3d ago | [Open role →](https://hiringsonar.com/jobs/6abe6bebef72efe4/vehicle-software-engineer-stoke-space?ref=github-repo) |
 | **Serval** | Founding Software Engineer | San Francisco | LinkedIn post | 3d ago | [Open role →](https://hiringsonar.com/jobs/91eb575d8f5dbc52/founding-software-engineer-serval?ref=github-repo) |
 | **Ericsson** | Staff Compiler Design Engineer | Austin | Bluesky post | 3d ago | [Open role →](https://hiringsonar.com/jobs/de7a6e4e08002e52/staff-compiler-design-engineer-ericsson?ref=github-repo) |
 | **Squarespace** | Software Engineer | New York | Bluesky post | 3d ago | [Open role →](https://hiringsonar.com/jobs/6a28e82e08610d22/software-engineer-squarespace?ref=github-repo) |
 | **Loft Orbital** | Onboard Software Engineer - Core Services | Remote | Bluesky post | 3d ago | [Open role →](https://hiringsonar.com/jobs/9c5058d4c8073d51/onboard-software-engineer-core-services-loft-orbital?ref=github-repo) |
-| **Amazon** | Senior Software Development Engineer, SDN Delivery, Amazon LEO | Remote | Bluesky post | 3d ago | [Open role →](https://hiringsonar.com/jobs/8c3489789a37921c/senior-software-development-engineer-sdn-delivery-amazon-leo-amazon?ref=github-repo) |
+| **Amazon** | Senior Software Development Engineer, SDN Delivery, Amazon LEO | Remote | Bluesky post | 4d ago | [Open role →](https://hiringsonar.com/jobs/8c3489789a37921c/senior-software-development-engineer-sdn-delivery-amazon-leo-amazon?ref=github-repo) |
 | **K2 Space** | FPGA Engineer (Software) | Los Angeles | Bluesky post | 4d ago | [Open role →](https://hiringsonar.com/jobs/50c02a0fe7b1ecb5/fpga-engineer-software-k2-space?ref=github-repo) |
 | **Startup team** | Founding Engineer | San Francisco | LinkedIn post | 4d ago | [Open role →](https://hiringsonar.com/jobs/dfb7dab666323378/founding-engineer?ref=github-repo) |
 | **Startup team** | Full Stack Engineer | New York | LinkedIn post | 4d ago | [Open role →](https://hiringsonar.com/jobs/4c16cfabf7338303/full-stack-engineer?ref=github-repo) |
@@ -35,21 +36,20 @@ _Last updated: **26 Dec 2026 23:22 UTC** · Showing **98** fresh posts from the 
 | **Muon Space** | Senior Remote Sensing Data Scientist, Cal/Val | Denver | Bluesky post | 5d ago | [Open role →](https://hiringsonar.com/jobs/0bf3bcdc1d35289d/senior-remote-sensing-data-scientist-cal-val-muon-space?ref=github-repo) |
 | **Axon** | Senior Software Engineer | Seattle | LinkedIn post | 5d ago | [Open role →](https://hiringsonar.com/jobs/d6921e62676f7bac/senior-software-engineer-axon?ref=github-repo) |
 | **CodeRound AI** | Full Stack Engineer | San Francisco | LinkedIn post | 5d ago | [Open role →](https://hiringsonar.com/jobs/bedba0e696c9df13/full-stack-engineer-coderound-ai?ref=github-repo) |
-| **MongoDB** | Senior Software Engineer, Atlas Clusters | New York | Bluesky post | 6d ago | [Open role →](https://hiringsonar.com/jobs/d830807420c58fad/senior-software-engineer-atlas-clusters-mongodb?ref=github-repo) |
 
 ## 🌍 Global Remote — Work From Anywhere
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Polluxa** | Product Manager Interns | Remote (Worldwide) | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/4620e1122a8b6049/product-manager-interns-polluxa?ref=github-repo) |
-| **Infobayailabs** | QA Trainee – Umi Project | Remote | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/8ff1f85e94670937/qa-trainee-umi-project-infobayailabs?ref=github-repo) |
-| **Startup team** | AI Engineer | Remote | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/63f13e84dbc9a357/ai-engineer?ref=github-repo) |
+| **Polluxa** | Product Manager Interns | Remote (Worldwide) | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/4620e1122a8b6049/product-manager-interns-polluxa?ref=github-repo) |
+| **Infobayailabs** | QA Trainee – Umi Project | Remote | LinkedIn post | 17h ago | [Direct Gmail →](https://hiringsonar.com/jobs/8ff1f85e94670937/qa-trainee-umi-project-infobayailabs?ref=github-repo) |
+| **Startup team** | AI Engineer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/63f13e84dbc9a357/ai-engineer?ref=github-repo) |
 | **WeLaunch** | Machine Learning Engineer (Project Based, Extension Likely) | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/939f380994f457af/machine-learning-engineer-project-based-extension-likely-welaunch?ref=github-repo) |
 | **Helios Tech Labs** | Full Stack Developer Intern | Mohali | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/610744ead586c844/full-stack-developer-intern-helios-tech-labs?ref=github-repo) |
 | **Fpt** | Senior AI Engineer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/efc9407ca8a13a91/senior-ai-engineer-fpt?ref=github-repo) |
 | **Gamecrown** | Unity Developer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/f55a1acfdbc5b04c/unity-developer-gamecrown?ref=github-repo) |
-| **Amrelshazly** | Junior AI Engineer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/644b18361d889f39/junior-ai-engineer-amrelshazly?ref=github-repo) |
-| **Kgisl** | Rpg Developer (1 Position) | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4d2d65a6834e9871/rpg-developer-1-position-kgisl?ref=github-repo) |
+| **Amrelshazly** | Junior AI Engineer | Remote | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/644b18361d889f39/junior-ai-engineer-amrelshazly?ref=github-repo) |
+| **Kgisl** | Rpg Developer (1 Position) | Remote | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4d2d65a6834e9871/rpg-developer-1-position-kgisl?ref=github-repo) |
 | **Candidzone** | GCP DevSecOps Engineer | Doha | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/d046e2e5807c14a9/gcp-devsecops-engineer-candidzone?ref=github-repo) |
 | **Flairstech** | Senior AI Developer | Remote (Worldwide) | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4e37813b80f1c8e2/senior-ai-developer-flairstech?ref=github-repo) |
 | **Royal Cyber** | Senior DevOps Engineer | Riyadh | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/ced822f82478baac/senior-devops-engineer-royal-cyber?ref=github-repo) |
@@ -100,10 +100,10 @@ _Last updated: **26 Dec 2026 23:22 UTC** · Showing **98** fresh posts from the 
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Startup team** | Shopify Developer | Gurugram | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/0b2d642ba9011f5a/shopify-developer?ref=github-repo) |
-| **Atobic** | Internship Hyderabad | Hyderabad | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f3aa9b158ddc19b2/internship-hyderabad-atobic?ref=github-repo) |
-| **Groversweets** | QA Assistant | Delhi NCR | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2c2fffed04b78e9b/qa-assistant-groversweets?ref=github-repo) |
-| **Startup team** | Entry-level / Junior Data Analyst | Jaipur | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c4affa4286be7267/entry-level-junior-data-analyst?ref=github-repo) |
+| **Startup team** | Shopify Developer | Gurugram | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/0b2d642ba9011f5a/shopify-developer?ref=github-repo) |
+| **Atobic** | Internship Hyderabad | Hyderabad | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f3aa9b158ddc19b2/internship-hyderabad-atobic?ref=github-repo) |
+| **Groversweets** | QA Assistant | Delhi NCR | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2c2fffed04b78e9b/qa-assistant-groversweets?ref=github-repo) |
+| **Startup team** | Entry-level / Junior Data Analyst | Jaipur | LinkedIn post | 23h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c4affa4286be7267/entry-level-junior-data-analyst?ref=github-repo) |
 | **Devstringx** | SDET | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0c22429196ecb7a6/sdet-devstringx?ref=github-repo) |
 | **FN7 Solutions** | Data Roles, From Freshers to Architects | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/cb5db68ba04edcf9/data-roles-from-freshers-to-architects-fn7-solutions?ref=github-repo) |
 | **Baidyanath Group** | Brand Manager / Product Manager – Nutraceuticals | Nagpur | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/a8941a2be411bc9c/brand-manager-product-manager-nutraceuticals-baidyanath-group?ref=github-repo) |
