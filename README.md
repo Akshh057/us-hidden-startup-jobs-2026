@@ -4,7 +4,7 @@ Fresh hiring posts shared directly by founders, engineering managers, and team l
 
 ⭐ **Star this repo** to bookmark it · 🇺🇸 **[US Hidden Jobs](https://hiringsonar.com/us-hidden-jobs?ref=github-repo)** · 🎓 **[US New Grad Jobs](https://hiringsonar.com/new-grad-jobs?ref=github-repo)** · 🔔 **[Get instant Telegram alerts on HiringSonar](https://hiringsonar.com/?ref=github-repo)** · 🧪 **[Try matching your resume with zero signup](https://hiringsonar.com/#try)**
 
-_Last updated: **01 Jan 2027 23:15 UTC** · Showing **95** fresh posts from the last 72 hours._
+_Last updated: **02 Jan 2027 04:45 UTC** · Showing **97** fresh posts from the last 72 hours._
 
 ---
 
@@ -15,18 +15,20 @@ _Last updated: **01 Jan 2027 23:15 UTC** · Showing **95** fresh posts from the 
 | **Menzotech** | Java Lead with AI – Telecom Domain | Denver | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/50f599aec6cfcd1c/java-lead-with-ai-telecom-domain-menzotech?ref=github-repo) |
 | **Startup team** | Senior Data Architect | Chicago | LinkedIn post | 4d ago | [Direct Gmail →](https://hiringsonar.com/jobs/89bc00e2203749b6/senior-data-architect?ref=github-repo) |
 | **State Street** | AI Orchestration Engineer, Vice President | Austin | LinkedIn post | 4d ago | [Direct Gmail →](https://hiringsonar.com/jobs/8395ee62a7e5962f/ai-orchestration-engineer-vice-president-state-street?ref=github-repo) |
-| **CuspAI** | Performance Engineer | Boston | Bluesky post | 6h ago | [Open role →](https://hiringsonar.com/jobs/458e46b96cb445cb/performance-engineer-cuspai?ref=github-repo) |
-| **Merje** | MDM Lead Engineer | New York | LinkedIn post | 7h ago | [Open role →](https://hiringsonar.com/jobs/37971d6839ef08a9/mdm-lead-engineer-merje?ref=github-repo) |
-| **Startup team** | SWE Intern | New York | LinkedIn post | 9h ago | [Open role →](https://hiringsonar.com/jobs/a26ef5f211e7e829/swe-intern?ref=github-repo) |
+| **Helios** | Founding Engineer | Boston | Bluesky post | 2h ago | [Open role →](https://hiringsonar.com/jobs/23b37a990f8b8724/founding-engineer-helios?ref=github-repo) |
+| **Helios** | First Engineer | Boston | LinkedIn post | 8h ago | [Open role →](https://hiringsonar.com/jobs/e6374b671a137e46/first-engineer-helios?ref=github-repo) |
+| **CuspAI** | Performance Engineer | Boston | Bluesky post | 12h ago | [Open role →](https://hiringsonar.com/jobs/458e46b96cb445cb/performance-engineer-cuspai?ref=github-repo) |
+| **Merje** | MDM Lead Engineer | New York | LinkedIn post | 12h ago | [Open role →](https://hiringsonar.com/jobs/37971d6839ef08a9/mdm-lead-engineer-merje?ref=github-repo) |
+| **Startup team** | SWE Intern | New York | LinkedIn post | 15h ago | [Open role →](https://hiringsonar.com/jobs/a26ef5f211e7e829/swe-intern?ref=github-repo) |
 | **Amazon Leo** | Sr. Software Development Engineer, Leo Autopilot | Austin | Bluesky post | 1d ago | [Open role →](https://hiringsonar.com/jobs/bd905e59ccf2c7e6/sr-software-development-engineer-leo-autopilot-amazon-leo?ref=github-repo) |
 | **Prolel** | Senior Software Engineer | New York | Bluesky post | 1d ago | [Open role →](https://hiringsonar.com/jobs/257b9e3e9126fff7/senior-software-engineer-prolel?ref=github-repo) |
 | **Merje** | Senior Product Designer | United States | LinkedIn post | 1d ago | [Open role →](https://hiringsonar.com/jobs/469eb54977684eac/senior-product-designer-merje?ref=github-repo) |
-| **Muon Space** | Product Management Intern-Information Systems (Summer 2027) | San Francisco | Bluesky post | 1d ago | [Open role →](https://hiringsonar.com/jobs/8143b693a697d4c4/product-management-intern-information-systems-summer-2027-muon-space?ref=github-repo) |
+| **Muon Space** | Product Management Intern-Information Systems (Summer 2027) | San Francisco | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/8143b693a697d4c4/product-management-intern-information-systems-summer-2027-muon-space?ref=github-repo) |
 | **Amazon Leo** | Data Engineer II, LEO GIS Geospatial Team | Seattle | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/cb39e78c19eaa16e/data-engineer-ii-leo-gis-geospatial-team-amazon-leo?ref=github-repo) |
 | **Merje** | Software Engineer – AI Research & Evaluation | United States | LinkedIn post | 2d ago | [Open role →](https://hiringsonar.com/jobs/89e1ead3d3bfb493/software-engineer-ai-research-evaluation-merje?ref=github-repo) |
 | **fal** | Software Engineer (Distributed Systems) | San Francisco | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/98ec6bcc22ad76c4/software-engineer-distributed-systems-fal?ref=github-repo) |
 | **Google** | Google Research Intern - Cognitive Agency in Human-AI Interactions | New York | LinkedIn post | 2d ago | [Open role →](https://hiringsonar.com/jobs/725e4cad86d41b63/google-research-intern-cognitive-agency-in-human-ai-interactions-google?ref=github-repo) |
-| **Amazon** | Business Intelligence Engineer, Amazon Leo ProdOps | Remote | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/7424ecb7f87f3f0d/business-intelligence-engineer-amazon-leo-prodops-amazon?ref=github-repo) |
+| **Amazon** | Business Intelligence Engineer, Amazon Leo ProdOps | Remote | Bluesky post | 3d ago | [Open role →](https://hiringsonar.com/jobs/7424ecb7f87f3f0d/business-intelligence-engineer-amazon-leo-prodops-amazon?ref=github-repo) |
 | **Atmos Clinic** | Founding Engineer | New York | LinkedIn post | 3d ago | [Open role →](https://hiringsonar.com/jobs/1b5b803ac2d0808c/founding-engineer-atmos-clinic?ref=github-repo) |
 | **Barbelle** | Full-stack Engineer | New York | LinkedIn post | 3d ago | [Open role →](https://hiringsonar.com/jobs/62e2f9158fee9daa/full-stack-engineer-barbelle?ref=github-repo) |
 | **Serval** | Deployment Strategist / Deployed Engineer | San Francisco | LinkedIn post | 3d ago | [Open role →](https://hiringsonar.com/jobs/e5f573c34faf1d3a/deployment-strategist-deployed-engineer-serval?ref=github-repo) |
@@ -44,9 +46,11 @@ _Last updated: **01 Jan 2027 23:15 UTC** · Showing **95** fresh posts from the 
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Startup team** | Senior Integrations Analyst | Remote | LinkedIn post | 7h ago | [Direct Gmail →](https://hiringsonar.com/jobs/cca8872948a6ec3f/senior-integrations-analyst?ref=github-repo) |
-| **LearnerTx Information Technology** | Senior Mobile Application Developer / Technical Lead | 6Th Of October City | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f7b598ef717ef9e1/senior-mobile-application-developer-technical-lead-learnertx-information-technol?ref=github-repo) |
-| **MachConsultants** | SharePoint Developer | Doha | LinkedIn post | 10h ago | [Direct Gmail →](https://hiringsonar.com/jobs/570264644c0e6bff/sharepoint-developer-machconsultants?ref=github-repo) |
+| **Trigen Technologies** | Senior AI Engineer (Agentic AI) | Plano | LinkedIn post | 10h ago | [Direct Gmail →](https://hiringsonar.com/jobs/4b50363e5ca14ca0/senior-ai-engineer-agentic-ai-trigen-technologies?ref=github-repo) |
+| **Startup team** | Senior Integrations Analyst | Remote | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/cca8872948a6ec3f/senior-integrations-analyst?ref=github-repo) |
+| **LearnerTx Information Technology** | Senior Mobile Application Developer / Technical Lead | 6Th Of October City | LinkedIn post | 14h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f7b598ef717ef9e1/senior-mobile-application-developer-technical-lead-learnertx-information-technol?ref=github-repo) |
+| **MachConsultants** | SharePoint Developer | Doha | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/570264644c0e6bff/sharepoint-developer-machconsultants?ref=github-repo) |
+| **Startup team** | Senior Full Stack Developer | Remote | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/5a2f5e7375264b8d/senior-full-stack-developer?ref=github-repo) |
 | **Startup team** | IT Support Computer Technician | Amman | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/63b95afe8ebbed50/it-support-computer-technician?ref=github-repo) |
 | **WebSenor** | DevOps Engineer | Udaipur | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/a0097bcd89c69236/devops-engineer-websenor?ref=github-repo) |
 | **Startup team** | FICO OMDM / Decision Management Developer | Riyadh | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/fabde18d8ccf041f/fico-omdm-decision-management-developer?ref=github-repo) |
@@ -77,16 +81,14 @@ _Last updated: **01 Jan 2027 23:15 UTC** · Showing **95** fresh posts from the 
 | **KOD Solutions** | Senior Flutter Developer | Cairo | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/b3cde3b076717896/senior-flutter-developer-kod-solutions?ref=github-repo) |
 | **Fluz** | Technical Product Manager, Delivery & Launch | Remote | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/cdc0bf6bbee6e581/technical-product-manager-delivery-launch-fluz?ref=github-repo) |
 | **Startup team** | Senior Front-End Engineer (Angular Heavy) | Remote | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/dc0a8697959146a9/senior-front-end-engineer-angular-heavy?ref=github-repo) |
-| **Startup team** | Data Engineer – Azure Databricks / Lakehouse | Remote | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4afe569c17a980a8/data-engineer-azure-databricks-lakehouse?ref=github-repo) |
-| **Hyfatech** | Senior .NET Developer – Azure & Agentic AI | Remote | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/911116072fb18e30/senior-net-developer-azure-agentic-ai-hyfatech?ref=github-repo) |
 
 ## 🇪🇺 UK & Europe — Fresh Hidden Tech Roles
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Startup team** | Platform Engineer | Stockholm | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0568a243e9d36627/platform-engineer?ref=github-repo) |
-| **Mapbox** | Software Engineering Intern | Helsinki | Bluesky post | 12h ago | [Open role →](https://hiringsonar.com/jobs/88af1691bc2c1c31/software-engineering-intern-mapbox?ref=github-repo) |
-| **Bigblue** | Product Manager Senior | Paris | Bluesky post | 16h ago | [Open role →](https://hiringsonar.com/jobs/fbc9934ae004dbcf/product-manager-senior-bigblue?ref=github-repo) |
+| **Startup team** | Platform Engineer | Stockholm | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0568a243e9d36627/platform-engineer?ref=github-repo) |
+| **Mapbox** | Software Engineering Intern | Helsinki | Bluesky post | 18h ago | [Open role →](https://hiringsonar.com/jobs/88af1691bc2c1c31/software-engineering-intern-mapbox?ref=github-repo) |
+| **Bigblue** | Product Manager Senior | Paris | Bluesky post | 21h ago | [Open role →](https://hiringsonar.com/jobs/fbc9934ae004dbcf/product-manager-senior-bigblue?ref=github-repo) |
 | **Arondite** | Lead Data Engineer | London | Bluesky post | 1d ago | [Open role →](https://hiringsonar.com/jobs/b6eff9f311abd5d9/lead-data-engineer-arondite?ref=github-repo) |
 | **Auxilius.ai** | Senior Full-Stack Engineer | Munich | Bluesky post | 1d ago | [Open role →](https://hiringsonar.com/jobs/3e765acfb8ca3657/senior-full-stack-engineer-auxilius-ai?ref=github-repo) |
 | **Fireworks AI** | Member of Technical Staff, Infra Bets, EMEA | Remote | Bluesky post | 2d ago | [Open role →](https://hiringsonar.com/jobs/1cc2f2cb3bea6b6e/member-of-technical-staff-infra-bets-emea-fireworks-ai?ref=github-repo) |
@@ -97,7 +99,7 @@ _Last updated: **01 Jan 2027 23:15 UTC** · Showing **95** fresh posts from the 
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Technostacks** | ERPNext Developer | Ahmedabad | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/49050609143349e3/erpnext-developer-technostacks?ref=github-repo) |
+| **Technostacks** | ERPNext Developer | Ahmedabad | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/49050609143349e3/erpnext-developer-technostacks?ref=github-repo) |
 | **Startup team** | AI/ML Engineer, Computer Vision | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/6c5ab498326ac9d3/ai-ml-engineer-computer-vision?ref=github-repo) |
 | **Nile University** | Research Assistant in AI and Neurotechnology | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0d71b958fbc587e8/research-assistant-in-ai-and-neurotechnology-nile-university?ref=github-repo) |
 | **Nyusoft** | Data Analyst | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/b4fc8be1f916df97/data-analyst-nyusoft?ref=github-repo) |
@@ -114,11 +116,11 @@ _Last updated: **01 Jan 2027 23:15 UTC** · Showing **95** fresh posts from the 
 | **Persistent Systems** | AI Prompt Engineer | Pune | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/dcbffef34744079b/ai-prompt-engineer-persistent-systems?ref=github-repo) |
 | **Mobio Solutions Inc.** | QA Engineer | Ahmedabad | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0a5308f97d8780b2/qa-engineer-mobio-solutions-inc?ref=github-repo) |
 | **AppZime Technologies** | Senior Software Developer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/31922b80e40e6796/senior-software-developer-appzime-technologies?ref=github-repo) |
-| **Diggibyte** | Data Scientist – Data & AI Engineering | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/598843ebd5fa96dc/data-scientist-data-ai-engineering-diggibyte?ref=github-repo) |
-| **dubdub** | AI Engineer / AI Intern | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4a38565eeee08ca0/ai-engineer-ai-intern-dubdub?ref=github-repo) |
-| **Startup team** | Lead RFIC Design Engineer | Nagpur | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/61904e1e4be5eefd/lead-rfic-design-engineer?ref=github-repo) |
-| **Barclays** | Analyst – Reporting & Insights | Gurugram | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/ed4adeafb2d89af4/analyst-reporting-insights-barclays?ref=github-repo) |
-| **Avows Technologies** | QA Manual Engineer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/5728139ae6880a6b/qa-manual-engineer-avows-technologies?ref=github-repo) |
+| **Diggibyte** | Data Scientist – Data & AI Engineering | Bengaluru | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/598843ebd5fa96dc/data-scientist-data-ai-engineering-diggibyte?ref=github-repo) |
+| **dubdub** | AI Engineer / AI Intern | Bengaluru | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4a38565eeee08ca0/ai-engineer-ai-intern-dubdub?ref=github-repo) |
+| **Startup team** | Lead RFIC Design Engineer | Nagpur | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/61904e1e4be5eefd/lead-rfic-design-engineer?ref=github-repo) |
+| **Barclays** | Analyst – Reporting & Insights | Gurugram | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/ed4adeafb2d89af4/analyst-reporting-insights-barclays?ref=github-repo) |
+| **Avows Technologies** | QA Manual Engineer | Remote | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/5728139ae6880a6b/qa-manual-engineer-avows-technologies?ref=github-repo) |
 | **Gotion Power Morocco** | Product Manager – Light Mobility Batteries | Remote | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/01e0ef095b8ef65d/product-manager-light-mobility-batteries-gotion-power-morocco?ref=github-repo) |
 | **Startup team** | Data Analyst | Remote | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/14008915922a921f/data-analyst?ref=github-repo) |
 | **CLCODING** | Python AI Internship | Remote | Bluesky post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/08acca47023368fd/python-ai-internship-clcoding?ref=github-repo) |
